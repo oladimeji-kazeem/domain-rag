@@ -1,0 +1,12 @@
+dslm-demo/
+│
+├── data/
+│   ├── contracts/          # Put your contract/finance text files here
+│   │   ├── contract1.txt
+│   │   ├── contract2.txt
+│   │   └── ...
+│
+├── requirements.txt        # Python packages
+├── preprocess.py           # Script to clean and prepare text
+├── build_vectordb.py       # Script to create vector store for RAG
+└── app.py                  # Streamlit app for querying
